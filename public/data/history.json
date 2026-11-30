@@ -8467,6 +8467,855 @@
           "popularityRank": 177
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "timezone": "PT",
+      "source": "2 Nov 2026 PT scrape",
+      "comparedTo": "2026-11-16",
+      "comparisonNote": "Deltas are vs the 2026-11-16 PT snapshot (one week).",
+      "counts": {
+        "listings": 301,
+        "bestsellers": 100,
+        "newReleases": 100,
+        "catalogReviews": 44165,
+        "weightedRating": 4.52
+      },
+      "roore": [
+        {
+          "asin": "B0GDC2M73C",
+          "title": "Tungsten Weighted Tape Strips for Pickleball Paddles Pickleball Paddle Weights Pickleball Paddle Weights - Weighted Tungsten Tape Roll Non-Toxic Lead Alternative (30 g Strips)",
+          "image": "https://m.media-amazon.com/images/I/81T8BfJIL4L._AC_UL320_.jpg",
+          "price": 11.95,
+          "rating": 4.3,
+          "reviews": 53,
+          "units": 50,
+          "bestsellerRank": null,
+          "newReleaseRank": null,
+          "keywords": {
+            "tungsten pickleball tape": 10,
+            "lead tape alternative pickleball": 13,
+            "tungsten weighted tape pickleball": 19,
+            "tungsten tape strips pickleball": 4
+          },
+          "deltaVs": "2026-11-16",
+          "reviewDelta": 0,
+          "ratingDelta": 0.0,
+          "bestsellerRankDelta": null,
+          "newReleaseRankDelta": null,
+          "keywordSlotDelta": {
+            "tungsten pickleball tape": {
+              "prev": 10,
+              "cur": 10,
+              "delta": 0
+            },
+            "tungsten weighted tape pickleball": {
+              "prev": 11,
+              "cur": 19,
+              "delta": 8
+            },
+            "tungsten tape strips pickleball": {
+              "prev": 2,
+              "cur": 4,
+              "delta": 2
+            },
+            "lead tape alternative pickleball": {
+              "prev": 12,
+              "cur": 13,
+              "delta": 1
+            }
+          }
+        },
+        {
+          "asin": "B0H696X4G4",
+          "title": "Roore Gen 4 100% EPP Foam Core With EVA Foam Ring Pickleball Paddles T700 Carbon Fiber Pickleball Paddle 16mm Thermoformed Pickleball Racket and Pickleball Rackets Pickle Ball Paddle (Gen 4 Elongated)",
+          "image": "https://m.media-amazon.com/images/I/61gqxgIjePL._AC_UL320_.jpg",
+          "price": 44.95,
+          "rating": 4.1,
+          "reviews": 32,
+          "units": null,
+          "bestsellerRank": null,
+          "newReleaseRank": null,
+          "keywords": {},
+          "deltaVs": "2026-11-16",
+          "reviewDelta": 1,
+          "ratingDelta": 0.0,
+          "bestsellerRankDelta": null,
+          "newReleaseRankDelta": null,
+          "keywordSlotDelta": {}
+        },
+        {
+          "asin": "B0DJ5M2MMW",
+          "title": "Tungsten Weighted Tape for Pickleball Paddles Golf Clubs Fishing Tennis Racket \u2013 1 Gram per Inch - Weighted Tungsten Tape Roll Non -Toxic Lead Tape Alternative",
+          "image": "https://m.media-amazon.com/images/I/71qlkzz5ZyL._AC_UL320_.jpg",
+          "price": 8.99,
+          "rating": 4.2,
+          "reviews": 121,
+          "units": 50,
+          "bestsellerRank": null,
+          "newReleaseRank": null,
+          "keywords": {
+            "tungsten pickleball tape": 17,
+            "pickleball tungsten tape 1 gram per inch": 9,
+            "tungsten weighted tape pickleball": 17
+          },
+          "deltaVs": "2026-11-16",
+          "reviewDelta": 1,
+          "ratingDelta": 0.0,
+          "bestsellerRankDelta": null,
+          "newReleaseRankDelta": null,
+          "keywordSlotDelta": {
+            "pickleball tungsten tape 1 gram per inch": {
+              "prev": 3,
+              "cur": 9,
+              "delta": 6
+            },
+            "tungsten pickleball tape": {
+              "prev": 6,
+              "cur": 17,
+              "delta": 11
+            },
+            "tungsten weighted tape pickleball": {
+              "prev": 7,
+              "cur": 17,
+              "delta": 10
+            },
+            "lead tape alternative pickleball": {
+              "prev": 10,
+              "cur": null,
+              "delta": null
+            }
+          }
+        },
+        {
+          "asin": "B0GJTZW6L2",
+          "title": "Tungsten Weighted Tape for Pickleball Paddles Golf Clubs Fishing Tennis Racket \u2013 1 Gram per Inch - Weighted Tungsten Tape Roll Non -Toxic Lead Tape Alternative",
+          "image": "https://m.media-amazon.com/images/I/510JaPkAm3L._AC_UL320_.jpg",
+          "price": 12.99,
+          "rating": 4.2,
+          "reviews": 121,
+          "units": null,
+          "bestsellerRank": null,
+          "newReleaseRank": null,
+          "keywords": {
+            "pickleball tungsten tape 1 gram per inch": 14,
+            "tungsten weighted tape pickleball": 14
+          },
+          "deltaVs": "2026-11-16",
+          "reviewDelta": 1,
+          "ratingDelta": 0.0,
+          "bestsellerRankDelta": null,
+          "newReleaseRankDelta": null,
+          "keywordSlotDelta": {
+            "pickleball tungsten tape 1 gram per inch": {
+              "prev": null,
+              "cur": 14,
+              "delta": null
+            },
+            "tungsten weighted tape pickleball": {
+              "prev": null,
+              "cur": 14,
+              "delta": null
+            }
+          }
+        }
+      ],
+      "serpTop10": {
+        "tungsten pickleball tape": [
+          {
+            "position": 1,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 2,
+            "asin": "B0D2PLZYW8",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 3,
+            "asin": "B0H1BMN3T9",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 4,
+            "asin": "B0H8JXBC7L",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 5,
+            "asin": "B0H1BVR98P",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 6,
+            "asin": "B0F7CNT6HN",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch)"
+          },
+          {
+            "position": 7,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 8,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          },
+          {
+            "position": 9,
+            "asin": "B0H5Q7G4PS",
+            "title": "3g Tungsten Weights Tape Strips, Non Toxic Paddle Balance Weights, Swing Weight Tuning Accessories for Pickleball Paddles, Tennis Racquets & Golf Clubs"
+          },
+          {
+            "position": 10,
+            "asin": "B0GDC2M73C",
+            "title": "Tungsten Weighted Tape Strips for Pickleball Paddles Pickleball Paddle Weights Pickleball Paddle Weights - Weighted Tungsten Tape Roll Non-Toxic Lead Alternative (30 g Strips)"
+          }
+        ],
+        "pickleball paddle weights": [
+          {
+            "position": 1,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 2,
+            "asin": "B0BY34Q2ML",
+            "title": "Lead Tape for Pickleball Paddles with High-Performance Adhesive."
+          },
+          {
+            "position": 3,
+            "asin": "B0CFG4NNFD",
+            "title": "CRBN Pickleball - Tungsten and Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 4,
+            "asin": "B0H1BVR98P",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 5,
+            "asin": "B0G37W9X8W",
+            "title": "Snap Weights for 16mm Pickleball Paddles, No-Residue Clip-On Design"
+          },
+          {
+            "position": 6,
+            "asin": "B0G381LX7M",
+            "title": "Snap Weights for 16mm Pickleball Paddles, No-Residue Clip-On Design"
+          },
+          {
+            "position": 7,
+            "asin": "B0G337KYDT",
+            "title": "Cap Weights for Pickleball Paddles, Weighted End Cap Counterbalance Set"
+          },
+          {
+            "position": 8,
+            "asin": "B0H1BMN3T9",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 9,
+            "asin": "B0F9WCZ72V",
+            "title": "30PCS Lead Tapes, 3g High Adhesive Lead Tape for Pickleballs,Tennis, Golf Clubs, Adjust The Paddle Weighted Lead Tape and Add Swing Weight"
+          },
+          {
+            "position": 10,
+            "asin": "B0CPLSBXKK",
+            "title": "20pcs Pickleball Lead Tape - 3M Adhesive Lead Tape for Pickleball Paddles with Storage Box, Weighted 3g Adhesive Strips for Golf Clubs Tennis Racket Increase Control & Power"
+          }
+        ],
+        "lead tape alternative pickleball": [
+          {
+            "position": 1,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 2,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 3,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          },
+          {
+            "position": 4,
+            "asin": "B0F2F8FBMV",
+            "title": "TRINKA 10pcs 3g Tungsten Tape Strips with Extra Strength 3M Adhesive"
+          },
+          {
+            "position": 5,
+            "asin": "B0BY34Q2ML",
+            "title": "Lead Tape for Pickleball Paddles with High-Performance Adhesive."
+          },
+          {
+            "position": 6,
+            "asin": "B0H1BMN3T9",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 7,
+            "asin": "B0F9WCZ72V",
+            "title": "30PCS Lead Tapes, 3g High Adhesive Lead Tape for Pickleballs,Tennis, Golf Clubs, Adjust The Paddle Weighted Lead Tape and Add Swing Weight"
+          },
+          {
+            "position": 8,
+            "asin": "B0CFG4NNFD",
+            "title": "CRBN Pickleball - Tungsten and Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 9,
+            "asin": "B0D7NXJY6X",
+            "title": "Enhance Pickleball Balance Pods, Tungsten Tape for Pickleball Paddles, Premium Quality Lead Tape Alternative for Pickleball Paddles, Easy Application Pickleball Paddle Weights, Gold"
+          },
+          {
+            "position": 10,
+            "asin": "B0HNRYNBXM",
+            "title": "20 PCS Tungsten Tape, Lead-Free Weights, Alternative to Lead Tape"
+          }
+        ],
+        "foam core pickleball paddle": [
+          {
+            "position": 1,
+            "asin": "B0HFMVYRXK",
+            "title": "USAPA Approved All-Foam Core Carbon Fiber Pickleball Paddles"
+          },
+          {
+            "position": 2,
+            "asin": "B0FQ8JFKGF",
+            "title": "Vatic Pro - V-Sol Pro 16mm - Foam Core - Includes Paddle Cover"
+          },
+          {
+            "position": 3,
+            "asin": "B0FQ5F9HGN",
+            "title": "Pickleball Paddle \u2013 Carbon Fiber Pickleball Paddle \u2013 100% Foam Core Performance Paddle"
+          },
+          {
+            "position": 4,
+            "asin": "B0HF42CRFG",
+            "title": "CPX Hyper+ Series Full Foam Pickleball with Hyperfoam X Core\u2122 Technology"
+          },
+          {
+            "position": 5,
+            "asin": "B0FQ7XX11W",
+            "title": "Vatic Pro - V-Sol Pro 16mm - Foam Core - Includes Paddle Cover"
+          },
+          {
+            "position": 6,
+            "asin": "B0CT92CGZP",
+            "title": "JOJOLEMON Pickleball Paddles, Carbon Fiber Pickleball Paddle with a 16mm Shark Power Polymer Core, The Pickleball Rackets Designed for Ultimate Spin & Consistency"
+          },
+          {
+            "position": 7,
+            "asin": "B09VCS7578",
+            "title": "JOOLA Ben Johns Hyperion CFS Pickleball Paddle \u2013 Carbon Surface with High Grit & Spin, Elongated Handle, USAPA Approved Ben Johns Paddle"
+          },
+          {
+            "position": 8,
+            "asin": "B0DQ5YLB3V",
+            "title": "JOOLA Pro IV Pickleball Paddles \u2013 Raw Carbon Fiber Surface \u2013 Perseus, Hyperion, Scorpeus & Magnus Shapes \u2013 14mm/16mm \u2013 Tech Flex Power \u2013 Propulsion Core \u2013 Wide or Elongated \u2013 UPA-A and USAP Approved"
+          },
+          {
+            "position": 9,
+            "asin": "B0HLX1TZKF",
+            "title": "Roore Diamond Grit MPP Foam Core Pickleball Paddle, Full Foam Gen 4, 16mm T700 Carbon Fiber, Elongated, with Cover, Recreational Use Only"
+          },
+          {
+            "position": 10,
+            "asin": "B0HK1K7T7L",
+            "title": "JOOLA Perseus Power FX Foam Pickleball Paddle, High-Grit 16mm Raw Carbon Fiber Surface, Adaptive Propulsion Core, UPA-A and USAP Approved, NFC Chip Enabled"
+          }
+        ],
+        "pickleball tungsten tape 1 gram per inch": [
+          {
+            "position": 1,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          },
+          {
+            "position": 2,
+            "asin": "B0D2PLZYW8",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 3,
+            "asin": "B0HP79VDZ9",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch, 80 Inch Long Roll)"
+          },
+          {
+            "position": 4,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 5,
+            "asin": "B0H1BMN3T9",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 6,
+            "asin": "B0F7CNT6HN",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch)"
+          },
+          {
+            "position": 7,
+            "asin": "B0H8JXBC7L",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 8,
+            "asin": "B0HP7D7B5B",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch, 100 Inch Long Roll)"
+          },
+          {
+            "position": 9,
+            "asin": "B0DJ5M2MMW",
+            "title": "Tungsten Weighted Tape for Pickleball Paddles Golf Clubs Fishing Tennis Racket \u2013 1 Gram per Inch - Weighted Tungsten Tape Roll Non -Toxic Lead Tape Alternative"
+          },
+          {
+            "position": 10,
+            "asin": "B0DY6FQ9R9",
+            "title": "PRO-Grade Weighted Tungsten Tape for Pickleball Paddles, Tennis Rackets or Golf Clubs | Non-Toxic | 60inches"
+          }
+        ],
+        "tungsten weighted tape pickleball": [
+          {
+            "position": 1,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 2,
+            "asin": "B0D2PLZYW8",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 3,
+            "asin": "B0H8JXBC7L",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 4,
+            "asin": "B0H1BVR98P",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 5,
+            "asin": "B0H1BMN3T9",
+            "title": "Pickleball Paddle Weights \u2013 Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 6,
+            "asin": "B0F7CNT6HN",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch)"
+          },
+          {
+            "position": 7,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 8,
+            "asin": "B0H5Q7G4PS",
+            "title": "3g Tungsten Weights Tape Strips, Non Toxic Paddle Balance Weights, Swing Weight Tuning Accessories for Pickleball Paddles, Tennis Racquets & Golf Clubs"
+          },
+          {
+            "position": 9,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          },
+          {
+            "position": 10,
+            "asin": "B0H5QF3NBQ",
+            "title": "3g Tungsten Weights Tape Strips, Non Toxic Paddle Balance Weights, Swing Weight Tuning Accessories for Pickleball Paddles, Tennis Racquets & Golf Clubs"
+          }
+        ],
+        "lead tape for pickleball paddles": [
+          {
+            "position": 1,
+            "asin": "B0F9WCZ72V",
+            "title": "30PCS Lead Tapes, 3g High Adhesive Lead Tape for Pickleballs,Tennis, Golf Clubs, Adjust The Paddle Weighted Lead Tape and Add Swing Weight"
+          },
+          {
+            "position": 2,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 3,
+            "asin": "B0F7CNT6HN",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch)"
+          },
+          {
+            "position": 4,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 5,
+            "asin": "B0BY34Q2ML",
+            "title": "Lead Tape for Pickleball Paddles with High-Performance Adhesive."
+          },
+          {
+            "position": 6,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          },
+          {
+            "position": 7,
+            "asin": "B0CFG4NNFD",
+            "title": "CRBN Pickleball - Tungsten and Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 8,
+            "asin": "B0BYRRSN9R",
+            "title": "2 Grams Per Inch Golf Lead Tape | 1/2''x 60'' Adhesive Lead Tape | Add Swing Weight for Golf Tennis Racket Pickleball Paddle Adjust Weight"
+          },
+          {
+            "position": 9,
+            "asin": "B0CKDFNH66",
+            "title": "20pcs Pickleball Lead Tape - 3M Adhesive Lead Tape for Pickleball Paddles with Storage Box, Weighted 3g Adhesive Strips for Golf Clubs Tennis Racket Increase Control & Power"
+          },
+          {
+            "position": 10,
+            "asin": "B0FFT11VRK",
+            "title": "JOOLA Pro IV Pickleball Paddle Edge Tape - Protects Pickleball Paddle Edge Guard & Covers Lead Tape - Fits All Brands and Most Thicknesses of Core - Multiple Colorful Pro IV Design Options"
+          }
+        ],
+        "pickleball paddle lead tape": [
+          {
+            "position": 1,
+            "asin": "B0F9WCZ72V",
+            "title": "30PCS Lead Tapes, 3g High Adhesive Lead Tape for Pickleballs,Tennis, Golf Clubs, Adjust The Paddle Weighted Lead Tape and Add Swing Weight"
+          },
+          {
+            "position": 2,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 3,
+            "asin": "B0BY34Q2ML",
+            "title": "Lead Tape for Pickleball Paddles with High-Performance Adhesive."
+          },
+          {
+            "position": 4,
+            "asin": "B0F7CNT6HN",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch)"
+          },
+          {
+            "position": 5,
+            "asin": "B0CFG4NNFD",
+            "title": "CRBN Pickleball - Tungsten and Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 6,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          },
+          {
+            "position": 7,
+            "asin": "B0BYRRSN9R",
+            "title": "2 Grams Per Inch Golf Lead Tape | 1/2''x 60'' Adhesive Lead Tape | Add Swing Weight for Golf Tennis Racket Pickleball Paddle Adjust Weight"
+          },
+          {
+            "position": 8,
+            "asin": "B0H8JXBC7L",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 9,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 10,
+            "asin": "B0CKDFNH66",
+            "title": "20pcs Pickleball Lead Tape - 3M Adhesive Lead Tape for Pickleball Paddles with Storage Box, Weighted 3g Adhesive Strips for Golf Clubs Tennis Racket Increase Control & Power"
+          }
+        ],
+        "tungsten tape strips pickleball": [
+          {
+            "position": 1,
+            "asin": "B0CNBFLF9N",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 2,
+            "asin": "B0H5Q7G4PS",
+            "title": "3g Tungsten Weights Tape Strips, Non Toxic Paddle Balance Weights, Swing Weight Tuning Accessories for Pickleball Paddles, Tennis Racquets & Golf Clubs"
+          },
+          {
+            "position": 3,
+            "asin": "B0D2PLZYW8",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 4,
+            "asin": "B0GDC2M73C",
+            "title": "Tungsten Weighted Tape Strips for Pickleball Paddles Pickleball Paddle Weights Pickleball Paddle Weights - Weighted Tungsten Tape Roll Non-Toxic Lead Alternative (30 g Strips)"
+          },
+          {
+            "position": 5,
+            "asin": "B0H68WBYT8",
+            "title": "20 PCS Pickleball Paddle Weights, Lead-Free Alternative to Lead Tape"
+          },
+          {
+            "position": 6,
+            "asin": "B0H5QF3NBQ",
+            "title": "3g Tungsten Weights Tape Strips, Non Toxic Paddle Balance Weights, Swing Weight Tuning Accessories for Pickleball Paddles, Tennis Racquets & Golf Clubs"
+          },
+          {
+            "position": 7,
+            "asin": "B0H8JXBC7L",
+            "title": "Pickleball Effect Weighted Tungsten Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles"
+          },
+          {
+            "position": 8,
+            "asin": "B0F7CNT6HN",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1/2 Gram Per Inch)"
+          },
+          {
+            "position": 9,
+            "asin": "B0F8HN1SQL",
+            "title": "DZrudun Pickleball Paddle Weights, 10Pc 3g Tungsten Tape for 12-16mm Paddle"
+          },
+          {
+            "position": 10,
+            "asin": "B0FPDLPJKC",
+            "title": "Paddle Tuning Tape for Pickleball Paddles | Non-Toxic & Customizable Alternative of Lead Tape for Pickleball Paddles (1 Gram Per Inch)"
+          }
+        ],
+        "lens-free pickleball glasses": [
+          {
+            "position": 1,
+            "asin": "B0GW8PD7KT",
+            "title": "Lens-Free Pickleball Glasses | Pickleball Glasses Without Lenses | Lightweight, Impact-Resistant, Lens-Free Protective Frame for Clear Vision on the Court"
+          },
+          {
+            "position": 2,
+            "asin": "B0HNTD39Q7",
+            "title": "Lensless Pickleball Glasses with Storage Case, Pickleball Eye Protection"
+          },
+          {
+            "position": 3,
+            "asin": "B0H3G7ZJ4X",
+            "title": "PG60 Lensless Pickleball Eyewear TR90 Sport Protective Glasses for Men"
+          },
+          {
+            "position": 4,
+            "asin": "B0H9WXRXBY",
+            "title": "Lensless Protective Sports Goggles with Storage Case"
+          },
+          {
+            "position": 5,
+            "asin": "B0HKF92BDX",
+            "title": "Lensless Glasses with Storage Case"
+          },
+          {
+            "position": 6,
+            "asin": "B0HM2V7YZ8",
+            "title": "Lensless Pickleball Glasses, Sports Eyewear for Men & Women"
+          },
+          {
+            "position": 7,
+            "asin": "B0HBV2QYPT",
+            "title": "Tanwater Lensless Pickleball Glasses for Women, Light Transparent Gray No-Lens Pickleball Glasses, No-Fog Open-View Sports Eyewear with No-Slip Fit for Pickleball Tennis Indoor Outdoor Play"
+          },
+          {
+            "position": 8,
+            "asin": "B0GRBCL9NZ",
+            "title": "ProX1 Lensless Pickleball Glasses for Men & Women"
+          },
+          {
+            "position": 9,
+            "asin": "B0HH9GSR14",
+            "title": "Konohan 4 Pcs Lensless Pickleball Glasses Set Sport Goggle Eye Protection,"
+          },
+          {
+            "position": 10,
+            "asin": "B0HCP1L8XW",
+            "title": "Lensless Glasses Compatible with Pickleball Eye Protection"
+          }
+        ],
+        "pickleball sling bag": [
+          {
+            "position": 1,
+            "asin": "B0972GTS8W",
+            "title": "Pickleball Bag with Fence Hook/Large Capacity/5 Dedicated Pockets"
+          },
+          {
+            "position": 2,
+            "asin": "B0FFSXG6PQ",
+            "title": "JOOLA Everyday Sling Bag - Lightweight Pickleball Backpack Holds 2 Paddles - Crossbody Bag with Bottle Pocket & Carabiner"
+          },
+          {
+            "position": 3,
+            "asin": "B08FWXX2BW",
+            "title": "Pickleball Bag with Fence Hook/Large Capacity/5 Dedicated Pockets"
+          },
+          {
+            "position": 4,
+            "asin": "B07S6BY5X1",
+            "title": "Athletico Sling Bag - Crossbody Backpack for Pickleball, Tennis, Racketball, and Travel for Men and Women"
+          },
+          {
+            "position": 5,
+            "asin": "B0F1DDNN9Y",
+            "title": "Selkirk Sport Backpacks | Pickleball Bags for Paddles & Accessories"
+          },
+          {
+            "position": 6,
+            "asin": "B0F9DW2B5T",
+            "title": "Pickleball Bag with Fence Hook/Large Capacity/5 Dedicated Pockets"
+          },
+          {
+            "position": 7,
+            "asin": "B0CH86N7MV",
+            "title": "Pickleball Bag, Tactical Pickleball Backpack for Men Women"
+          },
+          {
+            "position": 8,
+            "asin": "B0FFCMH2CF",
+            "title": "Pickleball Sling Bag, Convertible Ultra-Light Backpack with Skin-Soft Fabric & Wet/Dry Pocket, Fits 4 Paddles + Gear"
+          },
+          {
+            "position": 9,
+            "asin": "B0FFC2Z745",
+            "title": "Pickleball Sling Bag, Convertible Ultra-Light Backpack with Skin-Soft Fabric & Wet/Dry Pocket, Fits 4 Paddles + Gear"
+          },
+          {
+            "position": 10,
+            "asin": "B0FFSZBKJZ",
+            "title": "JOOLA Everyday Sling Bag - Lightweight Pickleball Backpack Holds 2 Paddles - Crossbody Bag with Bottle Pocket & Carabiner"
+          }
+        ],
+        "pickleball backpack": [
+          {
+            "position": 1,
+            "asin": "B0DM4QRMP7",
+            "title": "Large Pickleball Bag Backpack Fits 4+ Paddles for Men & Women"
+          },
+          {
+            "position": 2,
+            "asin": "B0FB8QR3HZ",
+            "title": "sportsnew Waterproof Pickleball Bag Men Women W/Shoe Compartment Fence Hook"
+          },
+          {
+            "position": 3,
+            "asin": "B0FB8SVKVX",
+            "title": "sportsnew Waterproof Pickleball Bag Men Women W/Shoe Compartment Fence Hook"
+          },
+          {
+            "position": 4,
+            "asin": "B0FFT17KQZ",
+            "title": "JOOLA Vision II Pickleball Backpack - Laptop Sleeve, Paddle & Gear Storage, Ventilated Shoe Compartment, Accessory Pockets, Side Mesh Bottle Holder & Fence Hook - Choose Black or Gray"
+          },
+          {
+            "position": 5,
+            "asin": "B0972GTS8W",
+            "title": "Pickleball Bag with Fence Hook/Large Capacity/5 Dedicated Pockets"
+          },
+          {
+            "position": 6,
+            "asin": "B0BG1GQGFP",
+            "title": "Ytonet Tennis Bag Tennis Backpack for Women Men 2 Rackets"
+          },
+          {
+            "position": 7,
+            "asin": "B0FB8V7DX8",
+            "title": "sportsnew Waterproof Pickleball Bag Men Women W/Shoe Compartment Fence Hook"
+          },
+          {
+            "position": 8,
+            "asin": "B0FB8WM8VV",
+            "title": "sportsnew Waterproof Pickleball Bag Men Women W/Shoe Compartment Fence Hook"
+          },
+          {
+            "position": 9,
+            "asin": "B0FH4JRZMH",
+            "title": "Pickleball Backpack for Men Women, Pickleball Bag Fits 4+ Paddles"
+          },
+          {
+            "position": 10,
+            "asin": "B0CH86N7MV",
+            "title": "Pickleball Bag, Tactical Pickleball Backpack for Men Women"
+          }
+        ]
+      },
+      "newReleaseTape": [
+        {
+          "asin": "B0HKG7RBZC",
+          "title": "EISBLAU 6 Pack Pickleball Paddle Weight Clips, 3g Black for 16mm Paddles",
+          "image": "https://m.media-amazon.com/images/I/61EdeapH6uL._AC_UL320_.jpg",
+          "newReleaseRank": 34,
+          "reviews": 23,
+          "price": "$9.99",
+          "mine": false
+        },
+        {
+          "asin": "B0HG19DH5F",
+          "title": "DZrudun Pickleball Paddle Weights, 3 Each of 6g/9g/12g End Cap Coins Bulk",
+          "image": "https://m.media-amazon.com/images/I/71WugXvA6RL._AC_UL320_.jpg",
+          "newReleaseRank": 44,
+          "reviews": 23,
+          "price": "$13.99",
+          "mine": false
+        },
+        {
+          "asin": "B0HKJ7WGDZ",
+          "title": "Pickleball Paddle Edge Guard Tape with End Cap Stickers",
+          "image": "https://m.media-amazon.com/images/I/61m4IE7KZaL._AC_SL1500_.jpg",
+          "newReleaseRank": 47,
+          "reviews": 1,
+          "price": "$10.92",
+          "mine": false
+        },
+        {
+          "asin": "B0HNRYNBXM",
+          "title": "20 PCS Tungsten Tape, Lead-Free Weights, Alternative to Lead Tape",
+          "image": "https://m.media-amazon.com/images/I/71RolXh4bJL._AC_UL320_.jpg",
+          "newReleaseRank": 49,
+          "reviews": 4,
+          "price": "$15.99",
+          "mine": false
+        },
+        {
+          "asin": "B0HKWZMZTS",
+          "title": "Bodhi Performance PROtune\u2122 Weighted PODS for Pickleball Paddles, 3G Strips \u2013 Precision Paddle Weight Customization for Balance, Stability, Swing Weight & Power \u2013 Easy Peel & Stick",
+          "image": "https://images-na.ssl-images-amazon.com/images/I/61alPcQ+fDL._AC_UL300_SR300,200_.jpg",
+          "newReleaseRank": 68,
+          "reviews": null,
+          "price": "$14.99",
+          "mine": false
+        },
+        {
+          "asin": "B0HFBZBGTL",
+          "title": "16mm Pickleball Snap Weights 5-Pack 4g NoResidue ClipOn One-Step Edge Guard | Precise 16mm frame fit,Tool-free snap-on,Removable & adjustable,Impact protection,Zero slip (48h tested)",
+          "image": "https://images-na.ssl-images-amazon.com/images/I/81qLsIDYlxL._AC_UL300_SR300,200_.jpg",
+          "newReleaseRank": 78,
+          "reviews": 32,
+          "price": "$13.59",
+          "mine": false
+        }
+      ],
+      "rooreExtra": [
+        {
+          "asin": "B0HD84Y2BM",
+          "bestsellerRank": null,
+          "newReleaseRank": null,
+          "popularityRank": null
+        },
+        {
+          "asin": "B0HD86VMZL",
+          "bestsellerRank": null,
+          "newReleaseRank": 54,
+          "popularityRank": 196
+        }
+      ]
     }
   ]
 }
