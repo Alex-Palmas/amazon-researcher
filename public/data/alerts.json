@@ -1,71 +1,89 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-07",
   "timezone": "PT",
-  "note": "Comparison is vs the 2026-11-16 PT snapshot (one week). No invented ranks or review counts.",
-  "comparedTo": "2026-11-16",
+  "note": "Comparison is vs the 2026-11-30 PT snapshot (one week). No invented ranks or review counts.",
+  "comparedTo": "2026-11-30",
   "alerts": [
     {
       "id": "strips-bs-still-off",
       "severity": "watch",
       "kind": "bestsellers",
       "title": "Roore strips still off accessories Best Sellers",
-      "body": "B0GDC2M73C was not on the accessories Best Sellers chart on 2026-11-16 and is still not on it this week (captured 100 ranks).",
+      "body": "B0GDC2M73C was not on the accessories Best Sellers chart on 2026-11-30 and is still not on it this week (captured 100 ranks).",
       "asin": "B0GDC2M73C",
-      "date": "2026-11-30"
+      "date": "2026-12-07"
     },
     {
-      "id": "serp-top4-same",
-      "severity": "info",
+      "id": "serp-new-B0H5Q7G4PS",
+      "severity": "watch",
       "kind": "serp",
-      "title": "No new ASIN in tungsten-tape organic 1\u20134",
-      "body": "Same four ASINs occupy organic 1\u20134 as on 2026-11-16 (order: #1 B0CNBFLF9N, #2 B0D2PLZYW8, #3 B0H1BMN3T9, #4 B0H8JXBC7L).",
-      "asin": "B0GDC2M73C",
-      "date": "2026-11-30"
+      "title": "New ASIN entered organic #4 on \u201ctungsten pickleball tape\u201d",
+      "body": "B0H5Q7G4PS \u00b7 3g Tungsten Weights Tape Strips, Non Toxic Paddle Balance Weights, Swing Weight Tuning Accessories for Pickleball Paddle. Was not in 2026-11-30 positions 1\u20134 (B0CNBFLF9N, B0D2PLZYW8, B0H1BMN3T9, B0H8JXBC7L); it was organic #9 on 2026-11-30.",
+      "asin": "B0H5Q7G4PS",
+      "date": "2026-12-07"
     },
     {
-      "id": "nr-tape-new-B0HKJ7WGDZ",
+      "id": "nr-tape-new-B0HJJPC46L",
       "severity": "watch",
       "kind": "new_release",
-      "title": "New Release #47: tape/weights (not in 2026-11-16 NR tape list)",
+      "title": "New Release #51: tape/weights (not in 2026-11-30 NR tape list)",
+      "body": "Pickleball Weighted Tungsten Tape Strips Variety Pack | 5g,3g and 1g strips | Pre cut strips make it easy to test different paddle configurations.",
+      "asin": "B0HJJPC46L",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "nr-tape-new-B0HKX3PM28",
+      "severity": "watch",
+      "kind": "new_release",
+      "title": "New Release #72: tape/weights (not in 2026-11-30 NR tape list)",
+      "body": "Bodhi Performance PROtune\u2122 Weighted PODS for Pickleball Paddles, 1.5G Strips \u2013 Precision Paddle Weight Customization for Balance, Stability, Swing Weight & Powe",
+      "asin": "B0HKX3PM28",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "nr-tape-new-B0HKWXV2MG",
+      "severity": "watch",
+      "kind": "new_release",
+      "title": "New Release #73: tape/weights (not in 2026-11-30 NR tape list)",
+      "body": "Bodhi Performance PROtune\u2122 Weighted PODS for Pickleball Paddles, 2.5G Strips \u2013 Precision Paddle Weight Customization for Balance, Stability, Swing Weight & Powe",
+      "asin": "B0HKWXV2MG",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "nr-tape-new-B0HHHSFJ9X",
+      "severity": "watch",
+      "kind": "new_release",
+      "title": "New Release #82: tape/weights (not in 2026-11-30 NR tape list)",
+      "body": "Pickleball Paddle Weights, 14mm Clip-On Weight Clips for Paddles, 6 Pack",
+      "asin": "B0HHHSFJ9X",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "nr-tape-new-B0HFC1X1ZM",
+      "severity": "watch",
+      "kind": "new_release",
+      "title": "New Release #84: tape/weights (not in 2026-11-30 NR tape list)",
+      "body": "16mm Pickleball Snap Weights 5-Pack 4g NoResidue ClipOn One-Step Edge Guard",
+      "asin": "B0HFC1X1ZM",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "nr-tape-new-B0HKJCDLVF",
+      "severity": "watch",
+      "kind": "new_release",
+      "title": "New Release #88: tape/weights (not in 2026-11-30 NR tape list)",
       "body": "Pickleball Paddle Edge Guard Tape with End Cap Stickers",
-      "asin": "B0HKJ7WGDZ",
-      "date": "2026-11-30"
+      "asin": "B0HKJCDLVF",
+      "date": "2026-12-07"
     },
     {
-      "id": "nr-tape-new-B0HNRYNBXM",
+      "id": "strips-kw-lead-alt-off",
       "severity": "watch",
-      "kind": "new_release",
-      "title": "New Release #49: tape/weights (not in 2026-11-16 NR tape list)",
-      "body": "20 PCS Tungsten Tape, Lead-Free Weights, Alternative to Lead Tape",
-      "asin": "B0HNRYNBXM",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "nr-tape-new-B0HFBZBGTL",
-      "severity": "watch",
-      "kind": "new_release",
-      "title": "New Release #78: tape/weights (not in 2026-11-16 NR tape list)",
-      "body": "16mm Pickleball Snap Weights 5-Pack 4g NoResidue ClipOn One-Step Edge Guard | Precise 16mm frame fit,Tool-free snap-on,Removable & adjustable,Impact protection,",
-      "asin": "B0HFBZBGTL",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "reviews-jump-B0H696X4G4",
-      "severity": "watch",
-      "kind": "reviews",
-      "title": "Review count +1 on B0H696X4G4",
-      "body": "31 \u2192 32 vs 2026-11-16.",
-      "asin": "B0H696X4G4",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "reviews-jump-B0DJ5M2MMW",
-      "severity": "watch",
-      "kind": "reviews",
-      "title": "Review count +1 on B0DJ5M2MMW",
-      "body": "120 \u2192 121 vs 2026-11-16. Parent review pool shared with B0GJTZW6L2 (counted once).",
-      "asin": "B0DJ5M2MMW",
-      "date": "2026-11-30"
+      "kind": "serp",
+      "title": "Strips fell out of top 20 for \u201clead tape alternative pickleball\u201d",
+      "body": "B0GDC2M73C was organic #13 on 2026-11-30 and is not in the first 20 organic results this week (organic #29 on the full first SERP page).",
+      "asin": "B0GDC2M73C",
+      "date": "2026-12-07"
     }
   ]
 }
